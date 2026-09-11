@@ -12,11 +12,11 @@ const amauryCardinale = {
     experience: [
         { 
             company: "Ematel S.A.", 
-            role: "Backend & IoT Developer",
+            role: "Backend & Data Engineer",
             focus: "Desarrollo de APIs REST, despliegue de servidores Linux, integración con ChirpStack y ThingsBoard."
         },
         { 
-            company: "Inteligencia Digital Seven SpA (ID7)", 
+            company: "Zelekpress", 
             role: "Software Engineer",
             focus: "Integración de IA, recolección de evidencia forense, automatización y bases de datos."
         }
@@ -44,7 +44,7 @@ const amauryCardinale = {
     projects: [
         {
             name: "SENTINEL",
-            description: "Plataforma multi-fuente de web scraping y recolección de evidencia forense para la investigación de siniestros vehiculares. Arquitectura orientada a la inmutabilidad de datos y automatización con IA.",
+            description: "Plataforma multi-fuente de web scraping y recolección de evidencia forense para investigación. Arquitectura orientada a la inmutabilidad de datos y automatización con IA.",
             technologies: ["Python", "Web Scraping", "OCR", "MinIO", "AI APIs"]
         },
         {
@@ -52,11 +52,6 @@ const amauryCardinale = {
             description: "Backend y orquestación de servicios para telemetría IoT. Configuración de proxies inversos, gestión de certificados SSL y despliegue de contenedores para comunicación de sensores.",
             technologies: ["Node.js", "Prisma", "PostgreSQL", "Docker", "Nginx", "ChirpStack", "ThingsBoard"]
         },
-        {
-            name: "OfertazaChile",
-            description: "Desarrollo de plataforma e-commerce y marketing de afiliados con enfoque en dispositivos Sleep Tech. Estructuración de layouts, metodologías de reseña de productos y estrategias SEO.",
-            technologies: ["PHP", "Composer", "Laragon", "Tailwind CSS"]
-        }
     ],
 
     currentlyLearning: [
@@ -67,7 +62,7 @@ const amauryCardinale = {
 
     contact: {
         email: "amaurycardinale14@gmail.com",
-        linkedin: "linkedin.com/in/TU-USUARIO",
-        github: "github.com/TU-USUARIO"
+        linkedin: "linkedin.com/in/amaury-cardinale",
+        github: "github.com/Amaury1414"
     }
 };
