@@ -1,68 +1,47 @@
-const amauryCardinale = {
-    name: "Amaury Sánchez Cardinale",
-    role: "Software Engineer & Full Stack Developer",
-    location: "Chile",
+# Hola, soy Amaury Sánchez Cardinale 👋
 
-    education: {
-        degree: "Ingeniero Civil Informático",
-        academicGrade: "Licenciado en Ciencias de la Ingeniería",
-        university: "Universidad Autónoma de Chile"
-    },
+**Ingeniero Civil Informático** · Desarrollo de software e Inteligencia Artificial · Santiago, Chile
 
-    experience: [
-        { 
-            company: "Ematel S.A.", 
-            role: "Backend & Data Engineer",
-            focus: "Desarrollo de APIs REST, despliegue de servidores Linux, integración con ChirpStack y ThingsBoard."
-        },
-        { 
-            company: "Zelekpress", 
-            role: "Software Engineer",
-            focus: "Integración de IA, recolección de evidencia forense, automatización y bases de datos."
-        }
-    ],
+Creo sistemas web completos, desde la base de datos hasta lo que ve el usuario, y les incorporo inteligencia artificial para automatizar tareas que normalmente se hacen a mano: leer documentos, transcribir entrevistas o reunir información de internet. Trabajo principalmente con **Python (Django)** y **Node.js**.
 
-    askMeAbout: [
-        "Software Architecture",
-        "Data Engineering & ETL",
-        "AI Integrations & OCR",
-        "IoT Telemetry (LoRa, ChirpStack)",
-        "System Deployment (Docker, Nginx)",
-        "Fraud Prevention & Web Scraping"
-    ],
+🔎 **Busco oportunidades** en desarrollo de software, datos o inteligencia artificial.
 
-    technologies: {
-        languages: ["Python", "JavaScript", "TypeScript", "SQL", "PHP", "Java"],
-        backend: ["Django", "Node.js", "Express", "Prisma", "REST APIs"],
-        frontend: ["HTML", "CSS", "Tailwind CSS", "Flutter"],
-        databases: ["PostgreSQL", "TimescaleDB", "MongoDB", "Cassandra"],
-        infrastructureAndDevOps: ["Docker", "Linux (VPS)", "Nginx", "Git", "MinIO (WORM Storage)"],
-        dataAndAI: ["Pandas", "NumPy", "TensorFlow", "OCR", "Anthropic Claude", "OpenAI GPT", "Google Gemini"],
-        iot: ["LoRa", "ChirpStack", "ThingsBoard", "ESP32", "MQTT"]
-    },
+---
 
-    projects: [
-        {
-            name: "SENTINEL",
-            description: "Plataforma multi-fuente de web scraping y recolección de evidencia forense para investigación. Arquitectura orientada a la inmutabilidad de datos y automatización con IA.",
-            technologies: ["Python", "Web Scraping", "OCR", "MinIO", "AI APIs"]
-        },
-        {
-            name: "EMATEL API & IoT Telemetry",
-            description: "Backend y orquestación de servicios para telemetría IoT. Configuración de proxies inversos, gestión de certificados SSL y despliegue de contenedores para comunicación de sensores.",
-            technologies: ["Node.js", "Prisma", "PostgreSQL", "Docker", "Nginx", "ChirpStack", "ThingsBoard"]
-        },
-    ],
+## 💼 Experiencia
 
-    currentlyLearning: [
-        "Machine Learning Operations (MLOps)", 
-        "Data Science Analytics", 
-        "Advanced Cloud Architecture"
-    ],
+**Cofundador y Desarrollador · Zelekpress** _(2025 – presente)_
+- Sistema que recopila información pública de internet y la ordena en un buscador, con lectura de texto en imágenes (web scraping, OCR).
+- Asistente con IA que lee documentos y grabaciones, y prepara borradores de informes para revisión profesional (LLM).
 
-    contact: {
-        email: "amaurycardinale14@gmail.com",
-        linkedin: "linkedin.com/in/amaury-cardinale",
-        github: "github.com/Amaury1414"
-    }
-};
+**Full Stack & IoT Engineer · Ematel S.A.** _(abr – nov 2026)_
+- Plataforma web y móvil para controlar en tiempo real la temperatura de cámaras de frío mediante sensores.
+- Alertas automáticas por celular y correo, y despliegue en servidor propio con Docker.
+
+**Soporte Técnico e Implementación · Proyecto Urban Sensor, U. Autónoma** _(2025)_
+- Implementación de la plataforma en municipalidades de Santiago y capacitación a funcionarios.
+
+## 🚀 Proyectos
+
+| Proyecto | Qué es | Tecnologías |
+|---|---|---|
+| **SimCampus** | Simulador de ficha clínica electrónica para que estudiantes de salud practiquen con pacientes ficticios. Datos separados por universidad e IA que ayuda a los docentes a redactar casos. | Next.js, TypeScript, PostgreSQL, LLM |
+| **Sancardi** | Plataforma para prevencionistas que genera matrices de riesgos (D.S. N°44) en PDF y Excel, planes de emergencia y registro de capacitaciones. | Next.js, Prisma, PostgreSQL, Docker |
+| **LitigaSimulador** | Simulador educativo de tramitación judicial que calcula plazos legales y guarda el historial de cada acción. | F#, .NET, PostgreSQL |
+
+## 🛠️ Herramientas
+
+- **Inteligencia artificial:** APIs de LLM (Claude, OpenAI, Gemini), OCR, transcripción de audio (Whisper), visión por computador
+- **Lenguajes:** Python, JavaScript / TypeScript, SQL, Dart, F#, Java, PHP
+- **Web y móvil:** Django, Node.js, Express, React, Next.js, Flutter
+- **Datos:** PostgreSQL, MongoDB, Redis, web scraping (Playwright), Power BI
+- **Infraestructura e IoT:** Docker, Linux, Nginx, MinIO/S3, ESP32, LoRaWAN, MQTT
+
+📚 **Aprendiendo:** RAG, agentes de IA y MLOps.
+
+## 📫 Contacto
+
+- ✉️ amaurycardinale14@gmail.com
+- 💼 [linkedin.com/in/amaury-cardinale](https://www.linkedin.com/in/amaury-cardinale)
+
+> 🔒 La mayoría de mis repositorios son privados porque son proyectos en desarrollo o de clientes. Si quieres ver más detalle, escríbeme.
